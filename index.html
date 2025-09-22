@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="login"></h1>
+    <script>
+        const username = prompt("Enter your username");
+        const password = prompt("Enter your password");
+
+        const loginElement = document.getElementById("login");
+
+        if (username ==="admin" && password === "secret"){
+            console.log("Welcome Admin");
+            loginElement.textContent = "Welcome Admin!";
+        }
+        else{
+            console.log(" Bad Login Credentials");
+            loginElement.textContent = "Bad login Credentials";
+        }
+    </script>
+</body>
+</html>
